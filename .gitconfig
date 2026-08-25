@@ -1,6 +1,7 @@
 [user]
 	name = Fredrik Klingenberg
 	email = fredrkl@gmail.com
+  signingkey = D4ED472A1FC8336F
 [init]
 	defaultBranch = main
 [alias]
