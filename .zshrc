@@ -70,7 +70,7 @@ ZSH_THEME="robbyrussell"
 # Custom plugins may be added to $ZSH_CUSTOM/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
-plugins=(git direnv)
+plugins=(git direnv rust)
 
 source $ZSH/oh-my-zsh.sh
 
@@ -105,6 +105,7 @@ source $ZSH/oh-my-zsh.sh
 export PATH="/opt/homebrew/opt/node@20/bin:$PATH"
 
 fpath+=~/.zsh/completion
+#fpath+=~/.zfunc
 
 autoload -Uz compinit
 compinit
