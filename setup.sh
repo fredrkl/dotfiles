@@ -1,3 +1,4 @@
+brew install wget
 brew install maven
 brew install openjdk@21
 brew install dapr/tap/dapr-cli
