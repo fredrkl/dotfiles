@@ -27,7 +27,6 @@ brew install watch
 brew install tree
 brew install argocd
 brew install marp-cli
-brew install kubectl
 brew install helm
 brew install glab
 brew install gh

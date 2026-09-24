@@ -168,3 +168,17 @@ alias t='tmux'
 
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
 export PATH="$HOME/.local/bin:$PATH"
+
+# Havenctl namespace switcher
+hns() {
+  local line ns cluster
+  line=$(havenctl namespaces list -o json \
+    | jq -r '.[] | select(.status=="active") | "\(.name)\t\(.cluster)\t\(.environment)"' \
+    | fzf --delimiter='\t' --with-nth=1,3 --query="$1" --select-1 --exit-0) || return 1
+  [ -z "$line" ] && return 1
+  ns=$(printf '%s' "$line" | cut -f1)
+  cluster=$(printf '%s' "$line" | cut -f2)
+  kubectl config use-context "$cluster" >/dev/null || return 1
+  kubectl config set-context --current --namespace="$ns" >/dev/null
+  echo "→ $cluster / $ns"
+}
