@@ -66,6 +66,12 @@ in my setup is:
 ctrl + a + I
 ```
 
+## Cloning out Azure DevOps Repos
+
+```bash
+git clone -c core.sshCommand="ssh -i ~/.ssh/id_rsa -o IdentitiesOnly=yes" git@ssh.dev...
+```
+
 ## Contributing
 
 If you have any improvements or suggestions, please feel free to open an issue

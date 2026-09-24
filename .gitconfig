@@ -13,3 +13,6 @@
 # Include Thon-specific config for repos under ~/repos/github/thon/
 [includeIf "gitdir:~/repos/github/thon/"]
   path = ~/.gitconfig-thon
+# Include Thon-specific-azure-devops config for repos under ~/repos/azure-devops/olavthon
+[includeIf "gitdir:~/repos/azure-devops/olavthon/"]
+  path = ~/.gitconfig-thon-azure-devops
