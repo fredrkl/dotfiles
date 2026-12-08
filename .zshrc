@@ -182,3 +182,11 @@ hns() {
   kubectl config set-context --current --namespace="$ns" >/dev/null
   echo "→ $cluster / $ns"
 }
+
+nvim() {
+  if [[ -n ${REX_BLOCK:-} && -z ${REX_SESSION:-} ]]; then
+    REX_SESSION="$REX_BLOCK" command nvim "$@"
+  else
+    command nvim "$@"
+  fi
+}
