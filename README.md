@@ -51,7 +51,7 @@ cd ~/dotfiles
 gpg --list-keys --keyid-format LONG
 ```
 
-### Setting up Tmux
+### Setting up Tmux (Optional)
 
 Run the following:
 
@@ -65,6 +65,12 @@ in my setup is:
 ```bash
 ctrl + a + I
 ```
+
+### Setting up Rex (Optional)
+
+Rex is a tmux replacement, and comes bundled with ghosty. There are no homebrew
+packages for it, so you will need to install it from their website:
+<https://www.superlogical.com/rex>.
 
 ## Cloning out Azure DevOps Repos
 
