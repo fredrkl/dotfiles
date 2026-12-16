@@ -190,3 +190,6 @@ nvim() {
     command nvim "$@"
   fi
 }
+
+# Rex CLI completion
+source <(rex completion zsh)
