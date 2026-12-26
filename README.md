@@ -16,6 +16,7 @@ tools:
 ## Contents
 
 - **.zshrc**: Configuration file for Zsh shell.
+- **.zshrc-wsl**: Configuration file for Zsh shell running on Windows.
 - **.gitconfig**: Configuration file for Git.
 - **.tmux.conf**: Configuration file for Tmux.
 - **.vimrc**: Configuration file for Vim.
